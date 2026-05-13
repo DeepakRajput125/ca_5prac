@@ -2,7 +2,6 @@ const Task = require('../models/task')
 
 
 
-// CREATE TASK
 const createTask = async(req, res) => {
 
     try {
@@ -31,7 +30,6 @@ let cache = {
     timestamp : null
 }
 
-// GET TASKS
 const getTasks = async(req, res) => {
 
     try {
@@ -59,7 +57,7 @@ const getTasks = async(req, res) => {
 
 
 
-// UPDATE TASK
+
 const updateTask = async(req, res) => {
 
     try {
@@ -82,7 +80,7 @@ const updateTask = async(req, res) => {
 
 
 
-// DELETE TASK
+
 const deleteTask = async(req, res) => {
 
     try {
